@@ -1,0 +1,89 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #000;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+header .logo {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #ff0000;
+}
+
+header input {
+  flex: 1;
+  margin: 0 10px;
+  padding: 5px 10px;
+}
+
+header button {
+  padding: 5px 10px;
+}
+
+header .profile {
+  margin-left: 10px;
+  font-size: 1.5rem;
+}
+
+/* Main layout */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+/* Vídeo principal */
+.video-main {
+  flex: 0 0 70%;
+}
+
+.video-main .video-player {
+  width: 100%;
+  height: 400px;
+  background: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Vídeos sugeridos */
+.video-suggestions {
+  flex: 0 0 30%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.suggestion {
+  display: flex;
+  gap: 10px;
+}
+
+.thumbnail {
+  width: 120px;
+  height: 70px;
+  background: #999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: #fff;
+}
